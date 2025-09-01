@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 const cookieParser = require('cookie-parser');
 const cors = require('cors');
 
-//create database connection
+//create database connection ///
 mongoose.connect('mongodb+srv://admin:gIn3Ge9NVkeQPKY6@cluster0.poqqzym.mongodb.net/')
 .then(()=>console.log('MongoDB connected'))
 .catch((error) => console.log(error));
